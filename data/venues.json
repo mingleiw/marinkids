@@ -68,6 +68,16 @@
   "source": "nominatim.openstreetmap.org"
  },
  {
+  "venue": "Children's Fairyland",
+  "city": "Oakland",
+  "lat": 37.8088234,
+  "lon": -122.2602497,
+  "query": "Children's Fairyland, Oakland, CA, USA",
+  "matched": "Children's Fairyland, 699, Bellevue Avenue, Adams Point, Downtown Oakland, Oakland, Alameda County, California, 94610, United States",
+  "resolved": "2026-11-30",
+  "source": "nominatim.openstreetmap.org"
+ },
+ {
   "venue": "Civic Center Library",
   "city": "San Rafael",
   "lat": 37.9984,
@@ -110,7 +120,7 @@
   "lon": null,
   "query": "Costeaux French Bakery, Healdsburg, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -120,7 +130,7 @@
   "lon": null,
   "query": "Cowell Theater, Fort Mason Center, San Francisco, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -202,7 +212,7 @@
   "lon": null,
   "query": "Fairmont San Francisco–Laurel Court Restaurant & Bar, San Francisco, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -214,13 +224,23 @@
   "source": "manual"
  },
  {
+  "venue": "Frosty Mountain Tree Farm",
+  "city": "Sebastopol",
+  "lat": null,
+  "lon": null,
+  "query": "Frosty Mountain Tree Farm, Sebastopol, CA, USA",
+  "matched": "no confident match",
+  "resolved": "2026-11-30",
+  "source": "nominatim.openstreetmap.org"
+ },
+ {
   "venue": "Garlock Tree Farm",
   "city": "Sebastopol",
   "lat": null,
   "lon": null,
   "query": "Garlock Tree Farm, Sebastopol, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -231,6 +251,16 @@
   "query": "Gerstle Park, San Rafael, CA, USA",
   "matched": "Gerstle Park, San Rafael, Marin County, California, United States",
   "resolved": "2026-09-19",
+  "source": "nominatim.openstreetmap.org"
+ },
+ {
+  "venue": "Grace Cathedral",
+  "city": "San Francisco",
+  "lat": 37.7918211,
+  "lon": -122.4134968,
+  "query": "Grace Cathedral, San Francisco, CA, USA",
+  "matched": "Grace Cathedral, The Great Stairs at Grace Cathedral, Lower Nob Hill, Nob Hill, San Francisco, California, 94108, United States",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -266,7 +296,7 @@
   "lon": null,
   "query": "Home Studio Yoga (Wee Yogis), San Anselmo, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -342,7 +372,7 @@
   "lon": null,
   "query": "Lawn next to the San Anselmo Library, Larkspur, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -378,7 +408,7 @@
   "lon": null,
   "query": "Little Hills Christmas Tree Farm, Petaluma, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -472,7 +502,7 @@
   "lon": null,
   "query": "Marin Shakespeare Company Downtown Theatre, San Rafael, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -638,6 +668,26 @@
   "source": "manual"
  },
  {
+  "venue": "Palace Hotel",
+  "city": "San Francisco",
+  "lat": 37.7879475,
+  "lon": -122.4019176,
+  "query": "Palace Hotel, San Francisco, CA, USA",
+  "matched": "Palace Hotel, 2, New Montgomery Street, Union Square, Financial District, San Francisco, California, 94105, United States",
+  "resolved": "2026-11-30",
+  "source": "nominatim.openstreetmap.org"
+ },
+ {
+  "venue": "Park Chalet",
+  "city": "San Francisco",
+  "lat": null,
+  "lon": null,
+  "query": "Park Chalet, San Francisco, CA, USA",
+  "matched": "no confident match",
+  "resolved": "2026-11-30",
+  "source": "nominatim.openstreetmap.org"
+ },
+ {
   "venue": "Petaluma Pumpkin Patch",
   "city": "Petaluma",
   "lat": 38.219,
@@ -712,6 +762,16 @@
   "source": "nominatim.openstreetmap.org"
  },
  {
+  "venue": "Reindeer Ridge Christmas Tree Farm",
+  "city": "Sebastopol",
+  "lat": null,
+  "lon": null,
+  "query": "Reindeer Ridge Christmas Tree Farm, Sebastopol, CA, USA",
+  "matched": "no confident match",
+  "resolved": "2026-11-30",
+  "source": "nominatim.openstreetmap.org"
+ },
+ {
   "venue": "Ring Mountain Preserve",
   "city": "Corte Madera",
   "lat": 37.9131523,
@@ -738,7 +798,7 @@
   "lon": null,
   "query": "Robin Sweeny Park Playground, Sausalito, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -748,7 +808,7 @@
   "lon": null,
   "query": "Roy's Redwoods Preserve, Fairfax, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -774,7 +834,7 @@
   "lon": null,
   "query": "San Domenico School, San Anselmo, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -784,7 +844,7 @@
   "lon": null,
   "query": "San Francisco City Cruises, San Francisco, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -840,7 +900,7 @@
   "lon": null,
   "query": "Sausalito Books by the Bay, Sausalito, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -912,7 +972,7 @@
   "lon": null,
   "query": "Strawberry Recreation, Mill Valley, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -922,7 +982,7 @@
   "lon": null,
   "query": "Tam Valley Community Center, Mill Valley, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {
@@ -952,7 +1012,7 @@
   "lon": null,
   "query": "The Meritage Resort & Space, Village Lawn, Napa, CA, USA",
   "matched": "no confident match",
-  "resolved": "2026-11-28",
+  "resolved": "2026-11-30",
   "source": "nominatim.openstreetmap.org"
  },
  {

@@ -472,6 +472,32 @@
   "origin": "marin-mommies"
  },
  {
+  "time": "11:30",
+  "title": "Brunch with Santa at the Park Chalet",
+  "venue": "Park Chalet",
+  "city": "San Francisco",
+  "region": "marin",
+  "ages": "All ages",
+  "blurb": "Come and dine with Santa Claus! Reservations recommended. Crackling Fireplace Live Accoustic Carols",
+  "source": "https://www.marinmommies.com/calendar/brunch-santa-park-chalet",
+  "day": 6,
+  "origin": "marin-mommies",
+  "until": "14:30"
+ },
+ {
+  "time": "12:00",
+  "title": "Children's Fairyland: Fairy Winterland",
+  "venue": "Children's Fairyland",
+  "city": "Oakland",
+  "region": "marin",
+  "ages": "All ages",
+  "blurb": "The return of Fairy Winterland and an Adults-only (21+) holiday party make Fairyland your winter",
+  "source": "https://www.marinmommies.com/calendar/childrens-fairyland-fairy-winterland",
+  "day": 6,
+  "origin": "marin-mommies",
+  "until": "19:00"
+ },
+ {
   "time": "12:00",
   "title": "Corte Madera Farmers Market",
   "venue": "Town Center Corte Madera",
@@ -538,6 +564,19 @@
  },
  {
   "time": "09:00",
+  "title": "Frosty Mountain Tree Farm, Sebastopol",
+  "venue": "Frosty Mountain Tree Farm",
+  "city": "Sebastopol",
+  "region": "marin",
+  "ages": "All ages",
+  "blurb": "Get into the holiday spirit at Frosty Mountain Tree Farm in Sebastopol! This family-friendly",
+  "source": "https://www.marinmommies.com/calendar/frosty-mountain-tree-farm-sebastopol",
+  "day": 6,
+  "origin": "marin-mommies",
+  "until": "17:00"
+ },
+ {
+  "time": "09:00",
   "title": "Garlock Tree Farm, Sebastopol",
   "venue": "Garlock Tree Farm",
   "city": "Sebastopol",
@@ -561,6 +600,19 @@
   "day": 2,
   "until": "11:40",
   "origin": "marin-mommies"
+ },
+ {
+  "time": "15:00",
+  "title": "Jolly Thursdays at Marin Country Mart",
+  "venue": "Marin Country Mart",
+  "city": "Larkspur",
+  "region": "marin",
+  "ages": "All ages",
+  "blurb": "Celebrate the holiday season at Marin Country Mart in Larkspur on Thursdays, December 3, 10 &",
+  "source": "https://www.marinmommies.com/calendar/jolly-thursdays-marin-country-mart",
+  "day": 4,
+  "origin": "marin-mommies",
+  "until": "17:00"
  },
  {
   "time": "09:30",
@@ -653,6 +705,19 @@
   "origin": "marin-mommies"
  },
  {
+  "time": "11:00",
+  "title": "Reindeer Ridge Christmas Tree Farm",
+  "venue": "Reindeer Ridge Christmas Tree Farm",
+  "city": "Sebastopol",
+  "region": "marin",
+  "ages": "All ages",
+  "blurb": "Celebrate the holiday season at Reindeer Ridge Christmas Tree Farm in Sebastopol! Bring the family",
+  "source": "https://www.marinmommies.com/calendar/reindeer-ridge-christmas-tree-farm-11",
+  "day": 1,
+  "origin": "marin-mommies",
+  "until": "17:00"
+ },
+ {
   "time": "19:00",
   "title": "San Francisco Ballet Nutcracker",
   "venue": "War Memorial Opera House",
@@ -676,6 +741,19 @@
   "day": 6,
   "origin": "marin-mommies",
   "until": "13:00"
+ },
+ {
+  "time": "12:30",
+  "title": "Santa Afternoon Tea at the Palace Hotel's Garden Court",
+  "venue": "Palace Hotel",
+  "city": "San Francisco",
+  "region": "marin",
+  "ages": "All ages",
+  "blurb": "Delight in the festive spirit with our Santa Afternoon Tea at the Garden Court—a magical experience",
+  "source": "https://www.marinmommies.com/calendar/santa-claus-tea-garden-court-palace-hotel",
+  "day": 6,
+  "origin": "marin-mommies",
+  "until": "16:00"
  },
  {
   "time": "13:00",
@@ -712,7 +790,7 @@
   "ages": "All ages",
   "blurb": "Discover the magic of The Secret Garden this holiday season at Marin Shakespeare Company's Downtown",
   "source": "https://www.marinmommies.com/calendar/secret-garden-presented-marin-shakespeare-company",
-  "day": 6,
+  "day": 5,
   "origin": "marin-mommies"
  },
  {
@@ -727,6 +805,18 @@
   "day": 5,
   "origin": "marin-mommies",
   "until": "11:00"
+ },
+ {
+  "time": "11:00",
+  "title": "Sing You a Merry Christmas at Grace Cathedral",
+  "venue": "Grace Cathedral",
+  "city": "San Francisco",
+  "region": "marin",
+  "ages": "All ages",
+  "blurb": "Celebrate the holiday season with Sing You a Merry Christmas, a festive, interactive sing-along for",
+  "source": "https://www.marinmommies.com/calendar/sing-you-merry-christmas-sing-along-0",
+  "day": 6,
+  "origin": "marin-mommies"
  },
  {
   "time": "11:00",
@@ -753,19 +843,6 @@
   "day": 2,
   "origin": "marin-mommies",
   "until": "10:30"
- },
- {
-  "time": "11:00",
-  "title": "Story Time with Mr. Brian",
-  "venue": "South Novato Library",
-  "city": "Novato",
-  "region": "marin",
-  "ages": "Under 6",
-  "blurb": "Join us in the South Novato Library for Story Time with Mr. Brian on Saturdays at 11am.",
-  "source": "https://marinlibrary.org/locations/mh/",
-  "day": 6,
-  "until": "12:00",
-  "origin": "marin-mommies"
  },
  {
   "time": "11:00",
@@ -892,7 +969,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season with ZooLights at the San Francisco Zoo! Returning for the first time",
   "source": "https://www.sfzoo.org/zoolights/",
-  "day": 0,
+  "day": 3,
   "origin": "marin-mommies",
   "until": "21:00"
  }
