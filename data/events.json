@@ -897,19 +897,6 @@
   "origin": "marin-mommies"
  },
  {
-  "time": "11:00",
-  "title": "Tinsel Tea With a Princess",
-  "venue": "Meritage Resort",
-  "city": "Napa",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "This special holiday tradition includes scrumptious presentations of desserts, scones, and tea",
-  "source": "https://www.marinmommies.com/calendar/tinsel-tea-princess",
-  "day": 6,
-  "origin": "marin-mommies",
-  "until": "16:00"
- },
- {
   "time": "10:30",
   "title": "Top of the Mark Magical Tea",
   "venue": "Mark Hopkins Hotel",
@@ -982,7 +969,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season with ZooLights at the San Francisco Zoo! Returning for the first time",
   "source": "https://www.sfzoo.org/zoolights/",
-  "day": 3,
+  "day": 4,
   "origin": "marin-mommies",
   "until": "21:00"
  }
