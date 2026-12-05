@@ -563,6 +563,19 @@
   "until": "17:15"
  },
  {
+  "time": "15:30",
+  "title": "French Storytime",
+  "venue": "Belvedere Tiburon Library",
+  "city": "Tiburon",
+  "region": "marin",
+  "ages": "Under 6",
+  "blurb": "Come say bonjour and enjoy a special storytime in French! Children will delight in stories, songs,",
+  "source": "https://www.marinmommies.com/calendar/french-storytime-2",
+  "day": 4,
+  "origin": "marin-mommies",
+  "until": "16:00"
+ },
+ {
   "time": "09:00",
   "title": "Frosty Mountain Tree Farm, Sebastopol",
   "venue": "Frosty Mountain Tree Farm",
@@ -597,7 +610,7 @@
   "ages": "Under 6",
   "blurb": "Jumping Jacks is an hour-long class that consists of activities that encourage creative movement,",
   "source": "https://heyzine.com/flip-book/c186a96ff1.html#page/10",
-  "day": 4,
+  "day": 2,
   "until": "11:40",
   "origin": "marin-mommies"
  },
@@ -623,7 +636,7 @@
   "ages": "Babies & toddlers",
   "blurb": "Jumping Jacks is an hour-long class that consists of activities that encourage creative movement,",
   "source": "https://heyzine.com/flip-book/c186a96ff1.html#page/10",
-  "day": 4,
+  "day": 2,
   "until": "10:30",
   "origin": "marin-mommies"
  },
@@ -700,7 +713,7 @@
   "ages": "Under 6",
   "blurb": "Join us for stories, movement, songs and rhymes for children ages 0-5.",
   "source": "https://marinlibrary.org/locations/mc/",
-  "day": 4,
+  "day": 2,
   "until": "10:00",
   "origin": "marin-mommies"
  },
@@ -713,7 +726,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season at Reindeer Ridge Christmas Tree Farm in Sebastopol! Bring the family",
   "source": "https://www.marinmommies.com/calendar/reindeer-ridge-christmas-tree-farm-11",
-  "day": 4,
+  "day": 5,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -741,19 +754,6 @@
   "day": 6,
   "origin": "marin-mommies",
   "until": "13:00"
- },
- {
-  "time": "12:30",
-  "title": "Santa Afternoon Tea at the Palace Hotel's Garden Court",
-  "venue": "Palace Hotel",
-  "city": "San Francisco",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Delight in the festive spirit with our Santa Afternoon Tea at the Garden Court—a magical experience",
-  "source": "https://www.marinmommies.com/calendar/santa-claus-tea-garden-court-palace-hotel",
-  "day": 6,
-  "origin": "marin-mommies",
-  "until": "16:00"
  },
  {
   "time": "13:00",
@@ -918,7 +918,7 @@
   "ages": "Under 6",
   "blurb": "Bring your little ones to Tumbling Tots at Novato Gymnastics Center! This fun, 45-minute drop-in",
   "source": "https://www.marinmommies.com/calendar/tumbling-tots-drop-gymnastics-kids-ages-5-under",
-  "day": 4,
+  "day": 2,
   "origin": "marin-mommies",
   "until": "13:15"
  },
@@ -943,7 +943,7 @@
   "ages": "All ages",
   "blurb": "Bring your little ones to Wee Yogis Open Play in San Anselmo for some indoor fun! Kids can climb,",
   "source": "https://www.marinmommies.com/calendar/wee-yogis-open-play-san-anselmo",
-  "day": 4,
+  "day": 2,
   "origin": "marin-mommies",
   "until": "11:45"
  },
@@ -969,7 +969,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season with ZooLights at the San Francisco Zoo! Returning for the first time",
   "source": "https://www.sfzoo.org/zoolights/",
-  "day": 4,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "21:00"
  }
