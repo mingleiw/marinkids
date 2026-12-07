@@ -571,7 +571,7 @@
   "ages": "All ages",
   "blurb": "Get into the holiday spirit at Frosty Mountain Tree Farm in Sebastopol! This family-friendly",
   "source": "https://www.marinmommies.com/calendar/frosty-mountain-tree-farm-sebastopol",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -584,7 +584,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season at Garlock Tree Farm in Sebastopol, a family Christmas tradition since",
   "source": "https://www.marinmommies.com/calendar/garlock-tree-farm-sebastopol",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -636,7 +636,7 @@
   "ages": "All ages",
   "blurb": "Visit Little Hills Christmas Tree Farm in west Petaluma for a fun family holiday tradition! Choose",
   "source": "https://www.marinmommies.com/calendar/little-hills-christmas-tree-farm%E2%80%93petaluma-1",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -662,7 +662,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holidays with Mark Foehringer‘s Nutcracker Sweets, a unique 50-minute production of",
   "source": "https://www.marinmommies.com/calendar/mark-foehringers-nutcracker-sweets-1",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies"
  },
  {
@@ -718,7 +718,7 @@
   "until": "17:00"
  },
  {
-  "time": "14:00",
+  "time": "18:00",
   "title": "San Francisco Ballet Nutcracker",
   "venue": "War Memorial Opera House",
   "city": "San Francisco",
@@ -726,7 +726,7 @@
   "ages": "All ages",
   "blurb": "Our most magical production returns to the Opera House stage, transporting audiences of all ages",
   "source": "https://www.marinmommies.com/calendar/san-francisco-ballet-nutcracker-13",
-  "day": 6,
+  "day": 2,
   "origin": "marin-mommies"
  },
  {
@@ -738,7 +738,7 @@
   "ages": "All ages",
   "blurb": "Join San Francisco City Cruises for a Santa Brunch Cruise and enjoy a festive day of dining on the",
   "source": "https://www.marinmommies.com/calendar/san-francisco-santa-brunch-cruise",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "13:00"
  },
@@ -751,7 +751,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season with a visit to Santa at Santa Rosa Plaza! Families can meet Santa",
   "source": "https://www.marinmommies.com/calendar/santa-photos-santa-rosa-plaza",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "16:15"
  },
@@ -790,7 +790,7 @@
   "ages": "All ages",
   "blurb": "Discover the magic of The Secret Garden this holiday season at Marin Shakespeare Company's Downtown",
   "source": "https://www.marinmommies.com/calendar/secret-garden-presented-marin-shakespeare-company",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies"
  },
  {
@@ -845,19 +845,6 @@
   "until": "10:30"
  },
  {
-  "time": "11:00",
-  "title": "StoryTUNES: Music & Movement Storytime at Belvedere Tiburon Library",
-  "venue": "Belvedere Tiburon Library",
-  "city": "Tiburon",
-  "region": "marin",
-  "ages": "Under 6",
-  "blurb": "Get ready to sing, dance, and move at StoryTUNES at the Belvedere Tiburon Library! Bring the family",
-  "source": "https://www.marinmommies.com/calendar/storytunes-music-movement-storytime-belvedere-tiburon-library",
-  "day": 6,
-  "origin": "marin-mommies",
-  "until": "11:30"
- },
- {
   "time": "08:00",
   "title": "Sunday Marin Farmers' Market",
   "venue": "Marin Civic Center Parking Lot",
@@ -892,7 +879,7 @@
   "ages": "All ages",
   "blurb": "3 seatings: 10:30 AM, 11:00 AM, and 11:30 AM (Event concludes and room closes at 2:00 pm) $135*",
   "source": "https://www.marinmommies.com/calendar/top-mark-magical-tea",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "14:00"
  },
