@@ -678,7 +678,7 @@
   "origin": "marin-mommies"
  },
  {
-  "time": "11:00",
+  "time": "09:00",
   "title": "Reindeer Ridge Christmas Tree Farm",
   "venue": "Reindeer Ridge Christmas Tree Farm",
   "city": "Sebastopol",
@@ -686,7 +686,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season at Reindeer Ridge Christmas Tree Farm in Sebastopol! Bring the family",
   "source": "https://www.marinmommies.com/calendar/reindeer-ridge-christmas-tree-farm-11",
-  "day": 5,
+  "day": 6,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -742,7 +742,7 @@
   "origin": "marin-mommies"
  },
  {
-  "time": "19:30",
+  "time": "14:00",
   "title": "The Secret Garden Presented by Marin Shakespeare Company",
   "venue": "Marin Shakespeare Company Downtown Theatre",
   "city": "San Rafael",
@@ -750,21 +750,8 @@
   "ages": "All ages",
   "blurb": "Discover the magic of The Secret Garden this holiday season at Marin Shakespeare Company's Downtown",
   "source": "https://www.marinmommies.com/calendar/secret-garden-presented-marin-shakespeare-company",
-  "day": 5,
+  "day": 6,
   "origin": "marin-mommies"
- },
- {
-  "time": "10:30",
-  "title": "Sing and Stomp at San Anselmo Library",
-  "venue": "Lawn next to the San Anselmo Library",
-  "city": "Larkspur",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Join the San Anselmo Library for Sing and Stomp on Fridays at 10:30 am! Babies, toddlers, and their",
-  "source": "https://www.marinmommies.com/calendar/sing-and-stomp-san-anselmo-library",
-  "day": 5,
-  "origin": "marin-mommies",
-  "until": "11:00"
  },
  {
   "time": "11:00",
