@@ -447,44 +447,6 @@
   "until": "11:00"
  },
  {
-  "time": "09:00",
-  "title": "Breakfast with Santa at Costeaux French Bakery – Healdsburg",
-  "venue": "Costeaux French Bakery",
-  "city": "Healdsburg",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Celebrate the holiday season with Breakfast with Santa at Costeaux French Bakery in downtown",
-  "source": "https://www.marinmommies.com/calendar/breakfast-santa-costeaux-french-bakery-%E2%80%93-healdsburg",
-  "day": 6,
-  "origin": "marin-mommies",
-  "until": "11:00"
- },
- {
-  "time": "09:30",
-  "title": "Breakfast with Santa at Silverado Resort",
-  "venue": "Silverado Resort",
-  "city": "Napa",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Now this is the way to wake up! Celebrate the enchantment of the season at Breakfast with Santa.",
-  "source": "https://www.marinmommies.com/calendar/breakfast-santa-silverado-resort",
-  "day": 6,
-  "origin": "marin-mommies"
- },
- {
-  "time": "11:30",
-  "title": "Brunch with Santa at the Park Chalet",
-  "venue": "Park Chalet",
-  "city": "San Francisco",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Come and dine with Santa Claus! Reservations recommended. Crackling Fireplace Live Accoustic Carols",
-  "source": "https://www.marinmommies.com/calendar/brunch-santa-park-chalet",
-  "day": 6,
-  "origin": "marin-mommies",
-  "until": "14:30"
- },
- {
   "time": "12:00",
   "title": "Children's Fairyland: Fairy Winterland",
   "venue": "Children's Fairyland",
@@ -493,7 +455,7 @@
   "ages": "All ages",
   "blurb": "The return of Fairy Winterland and an Adults-only (21+) holiday party make Fairyland your winter",
   "source": "https://www.marinmommies.com/calendar/childrens-fairyland-fairy-winterland",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "19:00"
  },
@@ -558,7 +520,7 @@
   "ages": "All ages",
   "blurb": "Get into the holiday spirit at Frosty Mountain Tree Farm in Sebastopol! This family-friendly",
   "source": "https://www.marinmommies.com/calendar/frosty-mountain-tree-farm-sebastopol",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -571,7 +533,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season at Garlock Tree Farm in Sebastopol, a family Christmas tradition since",
   "source": "https://www.marinmommies.com/calendar/garlock-tree-farm-sebastopol",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -622,7 +584,7 @@
   "ages": "All ages",
   "blurb": "Visit Little Hills Christmas Tree Farm in west Petaluma for a fun family holiday tradition! Choose",
   "source": "https://www.marinmommies.com/calendar/little-hills-christmas-tree-farm%E2%80%93petaluma-1",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "17:00"
  },
@@ -648,18 +610,18 @@
   "ages": "All ages",
   "blurb": "Celebrate the holidays with Mark Foehringer‘s Nutcracker Sweets, a unique 50-minute production of",
   "source": "https://www.marinmommies.com/calendar/mark-foehringers-nutcracker-sweets-1",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies"
  },
  {
   "time": "10:30",
-  "title": "Monday Storytime at Imagination Park",
+  "title": "Monday Storytime in San Anselmo",
   "venue": "Imagination Park",
   "city": "San Anselmo",
   "region": "marin",
   "ages": "Under 6",
-  "blurb": "Bring your little ones to Imagination Park in downtown San Anselmo for a fun morning of stories,",
-  "source": "https://www.marinmommies.com/calendar/monday-storytime-imagination-park",
+  "blurb": "Join the San Anselmo Public Library on Mondays from 10:30–11 am for outdoor storytime at",
+  "source": "https://www.marinmommies.com/calendar/monday-storytime-imagination-park-san-anselmo",
   "day": 1,
   "origin": "marin-mommies",
   "until": "11:00"
@@ -686,12 +648,12 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season at Reindeer Ridge Christmas Tree Farm in Sebastopol! Bring the family",
   "source": "https://www.marinmommies.com/calendar/reindeer-ridge-christmas-tree-farm-11",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "17:00"
  },
  {
-  "time": "14:00",
+  "time": "18:00",
   "title": "San Francisco Ballet Nutcracker",
   "venue": "War Memorial Opera House",
   "city": "San Francisco",
@@ -699,7 +661,7 @@
   "ages": "All ages",
   "blurb": "Our most magical production returns to the Opera House stage, transporting audiences of all ages",
   "source": "https://www.marinmommies.com/calendar/san-francisco-ballet-nutcracker-13",
-  "day": 6,
+  "day": 2,
   "origin": "marin-mommies"
  },
  {
@@ -711,22 +673,9 @@
   "ages": "All ages",
   "blurb": "Join San Francisco City Cruises for a Santa Brunch Cruise and enjoy a festive day of dining on the",
   "source": "https://www.marinmommies.com/calendar/san-francisco-santa-brunch-cruise",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "13:00"
- },
- {
-  "time": "12:00",
-  "title": "Santa Saturdays at Bon Air in Greenbrae",
-  "venue": "Bon Air Center",
-  "city": "Greenbrae",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Celebrate the holiday season at Santa Saturdays at Bon Air in Greenbrae on December 5, 12, and 19,",
-  "source": "https://www.marinmommies.com/calendar/santa-saturdays-bon-air",
-  "day": 6,
-  "origin": "marin-mommies",
-  "until": "15:00"
  },
  {
   "time": "09:00",
@@ -750,19 +699,7 @@
   "ages": "All ages",
   "blurb": "Discover the magic of The Secret Garden this holiday season at Marin Shakespeare Company's Downtown",
   "source": "https://www.marinmommies.com/calendar/secret-garden-presented-marin-shakespeare-company",
-  "day": 6,
-  "origin": "marin-mommies"
- },
- {
-  "time": "11:00",
-  "title": "Sing You a Merry Christmas at Grace Cathedral",
-  "venue": "Grace Cathedral",
-  "city": "San Francisco",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Celebrate the holiday season with Sing You a Merry Christmas, a festive, interactive sing-along for",
-  "source": "https://www.marinmommies.com/calendar/sing-you-merry-christmas-sing-along-0",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies"
  },
  {
@@ -793,16 +730,16 @@
  },
  {
   "time": "08:00",
-  "title": "Sunday Marin Farmers' Market",
+  "title": "Sunday Marin Farmers Market in San Rafael",
   "venue": "Marin Civic Center Parking Lot",
   "city": "San Rafael",
   "region": "marin",
   "ages": "All ages",
-  "blurb": "Visit the market every Sunday, rain or shine, and see why the Marin farmers market is one of the",
-  "source": "https://www.agriculturalinstitute.org/sunday-marin",
+  "blurb": "Bring the whole family to the Sunday Marin Farmers Market in San Rafael every Sunday from 8 am–1 pm",
+  "source": "https://www.marinmommies.com/calendar/sunday-marin-farmers-market-0",
   "day": 0,
-  "until": "13:00",
-  "origin": "marin-mommies"
+  "origin": "marin-mommies",
+  "until": "13:00"
  },
  {
   "time": "08:00",
@@ -826,7 +763,7 @@
   "ages": "All ages",
   "blurb": "3 seatings: 10:30 AM, 11:00 AM, and 11:30 AM (Event concludes and room closes at 2:00 pm) $135*",
   "source": "https://www.marinmommies.com/calendar/top-mark-magical-tea",
-  "day": 6,
+  "day": 0,
   "origin": "marin-mommies",
   "until": "14:00"
  },
