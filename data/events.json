@@ -455,7 +455,7 @@
   "ages": "All ages",
   "blurb": "The return of Fairy Winterland and an Adults-only (21+) holiday party make Fairyland your winter",
   "source": "https://www.marinmommies.com/calendar/childrens-fairyland-fairy-winterland",
-  "day": 0,
+  "day": 6,
   "origin": "marin-mommies",
   "until": "19:00"
  },
@@ -512,32 +512,6 @@
   "until": "17:15"
  },
  {
-  "time": "09:00",
-  "title": "Frosty Mountain Tree Farm, Sebastopol",
-  "venue": "Frosty Mountain Tree Farm",
-  "city": "Sebastopol",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Get into the holiday spirit at Frosty Mountain Tree Farm in Sebastopol! This family-friendly",
-  "source": "https://www.marinmommies.com/calendar/frosty-mountain-tree-farm-sebastopol",
-  "day": 0,
-  "origin": "marin-mommies",
-  "until": "17:00"
- },
- {
-  "time": "09:00",
-  "title": "Garlock Tree Farm, Sebastopol",
-  "venue": "Garlock Tree Farm",
-  "city": "Sebastopol",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Celebrate the holiday season at Garlock Tree Farm in Sebastopol, a family Christmas tradition since",
-  "source": "https://www.marinmommies.com/calendar/garlock-tree-farm-sebastopol",
-  "day": 0,
-  "origin": "marin-mommies",
-  "until": "17:00"
- },
- {
   "time": "10:40",
   "title": "High Jump for Children (26 mos. to 4 yrs)",
   "venue": "San Rafael Community Center",
@@ -577,19 +551,6 @@
  },
  {
   "time": "09:00",
-  "title": "Little Hills Christmas Tree Farm in Petaluma",
-  "venue": "Little Hills Christmas Tree Farm",
-  "city": "Petaluma",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Visit Little Hills Christmas Tree Farm in west Petaluma for a fun family holiday tradition! Choose",
-  "source": "https://www.marinmommies.com/calendar/little-hills-christmas-tree-farm%E2%80%93petaluma-1",
-  "day": 0,
-  "origin": "marin-mommies",
-  "until": "17:00"
- },
- {
-  "time": "09:00",
   "title": "Marin Country Mart Farmers Market in Larkspur",
   "venue": "Marin Country Mart",
   "city": "Larkspur",
@@ -600,18 +561,6 @@
   "day": 6,
   "origin": "marin-mommies",
   "until": "14:00"
- },
- {
-  "time": "11:00",
-  "title": "Mark Foehringer's Nutcracker Sweets",
-  "venue": "Cowell Theater, Fort Mason Center",
-  "city": "San Francisco",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Celebrate the holidays with Mark Foehringer‘s Nutcracker Sweets, a unique 50-minute production of",
-  "source": "https://www.marinmommies.com/calendar/mark-foehringers-nutcracker-sweets-1",
-  "day": 0,
-  "origin": "marin-mommies"
  },
  {
   "time": "10:30",
@@ -640,19 +589,6 @@
   "origin": "marin-mommies"
  },
  {
-  "time": "09:00",
-  "title": "Reindeer Ridge Christmas Tree Farm",
-  "venue": "Reindeer Ridge Christmas Tree Farm",
-  "city": "Sebastopol",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Celebrate the holiday season at Reindeer Ridge Christmas Tree Farm in Sebastopol! Bring the family",
-  "source": "https://www.marinmommies.com/calendar/reindeer-ridge-christmas-tree-farm-11",
-  "day": 0,
-  "origin": "marin-mommies",
-  "until": "17:00"
- },
- {
   "time": "18:00",
   "title": "San Francisco Ballet Nutcracker",
   "venue": "War Memorial Opera House",
@@ -665,19 +601,6 @@
   "origin": "marin-mommies"
  },
  {
-  "time": "11:00",
-  "title": "San Francisco Santa Brunch Cruise",
-  "venue": "San Francisco City Cruises",
-  "city": "San Francisco",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Join San Francisco City Cruises for a Santa Brunch Cruise and enjoy a festive day of dining on the",
-  "source": "https://www.marinmommies.com/calendar/san-francisco-santa-brunch-cruise",
-  "day": 0,
-  "origin": "marin-mommies",
-  "until": "13:00"
- },
- {
   "time": "09:00",
   "title": "Sausalito Farmers Market",
   "venue": "Dunphy Park parking lot",
@@ -688,18 +611,6 @@
   "source": "https://www.instagram.com/sausalitocertifiedfarmersmkt/",
   "day": 0,
   "until": "14:00",
-  "origin": "marin-mommies"
- },
- {
-  "time": "14:00",
-  "title": "The Secret Garden Presented by Marin Shakespeare Company",
-  "venue": "Marin Shakespeare Company Downtown Theatre",
-  "city": "San Rafael",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Discover the magic of The Secret Garden this holiday season at Marin Shakespeare Company's Downtown",
-  "source": "https://www.marinmommies.com/calendar/secret-garden-presented-marin-shakespeare-company",
-  "day": 0,
   "origin": "marin-mommies"
  },
  {
@@ -755,19 +666,6 @@
   "origin": "marin-mommies"
  },
  {
-  "time": "10:30",
-  "title": "Top of the Mark Magical Tea",
-  "venue": "Mark Hopkins Hotel",
-  "city": "San Francisco",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "3 seatings: 10:30 AM, 11:00 AM, and 11:30 AM (Event concludes and room closes at 2:00 pm) $135*",
-  "source": "https://www.marinmommies.com/calendar/top-mark-magical-tea",
-  "day": 0,
-  "origin": "marin-mommies",
-  "until": "14:00"
- },
- {
   "time": "12:30",
   "title": "Tumbling Tots: Drop-In Gymnastics for Kids Ages 5 & Under",
   "venue": "Novato Gymnastics Center",
@@ -814,7 +712,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season with ZooLights at the San Francisco Zoo! Returning for the first time",
   "source": "https://www.sfzoo.org/zoolights/",
-  "day": 0,
+  "day": 3,
   "origin": "marin-mommies",
   "until": "21:00"
  }
