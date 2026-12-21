@@ -448,19 +448,6 @@
  },
  {
   "time": "12:00",
-  "title": "Children's Fairyland: Fairy Winterland",
-  "venue": "Children's Fairyland",
-  "city": "Oakland",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "The return of Fairy Winterland and an Adults-only (21+) holiday party make Fairyland your winter",
-  "source": "https://www.marinmommies.com/calendar/childrens-fairyland-fairy-winterland",
-  "day": 0,
-  "origin": "marin-mommies",
-  "until": "19:00"
- },
- {
-  "time": "12:00",
   "title": "Corte Madera Farmers Market",
   "venue": "Town Center Corte Madera",
   "city": "Corte Madera",
@@ -560,18 +547,6 @@
   "source": "https://www.gymworldmarin.com/open-gym",
   "day": 0,
   "until": "11:30",
-  "origin": "marin-mommies"
- },
- {
-  "time": "14:00",
-  "title": "San Francisco Ballet Nutcracker",
-  "venue": "War Memorial Opera House",
-  "city": "San Francisco",
-  "region": "marin",
-  "ages": "All ages",
-  "blurb": "Our most magical production returns to the Opera House stage, transporting audiences of all ages",
-  "source": "https://www.marinmommies.com/calendar/san-francisco-ballet-nutcracker-13",
-  "day": 0,
   "origin": "marin-mommies"
  },
  {
@@ -686,7 +661,7 @@
   "ages": "All ages",
   "blurb": "Celebrate the holiday season with ZooLights at the San Francisco Zoo! Returning for the first time",
   "source": "https://www.sfzoo.org/zoolights/",
-  "day": 0,
+  "day": 3,
   "origin": "marin-mommies",
   "until": "21:00"
  }
