@@ -250,7 +250,9 @@
   function countFor(d) {
     var n = 0, y = ymd(d);
     for (var k = 0; k < EVENTS.length; k++)
-      if (EVENTS[k].day === d.getDay() || EVENTS[k].date === y) n++;
+      if ((EVENTS[k].day === d.getDay() &&
+           !(EVENTS[k].skip_dates && EVENTS[k].skip_dates.indexOf(y) !== -1)) ||
+          EVENTS[k].date === y) n++;
     return n;
   }
 
@@ -351,7 +353,11 @@
 
   function render() {
     var d = week[picked];
-    var list = EVENTS.filter(function (e) { return e.day === d.getDay() || e.date === ymd(d); })
+    var list = EVENTS.filter(function (e) {
+                       return (e.day === d.getDay() &&
+                               !(e.skip_dates && e.skip_dates.indexOf(ymd(d)) !== -1)) ||
+                              e.date === ymd(d);
+                     })
                      .filter(evMatches)
                      .sort(function (a, b) {
                        var ta = a.time || '99:99', tb = b.time || '99:99';

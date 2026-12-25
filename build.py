@@ -248,6 +248,88 @@ EVENT_AGE_TAGS = {
 }
 
 
+def _norm_event_title(title, venue=''):
+    """Title key for cross-source dedupe. Aggregators suffix the venue
+    ('Bilingual Spanish Storytime at San Anselmo Library') where the
+    organizer's own listing doesn't, so strip that suffix before comparing."""
+    t = (title or '').strip().lower()
+    v = (venue or '').strip().lower()
+    if v and t.endswith(' at ' + v):
+        t = t[:-(len(v) + 4)]
+    else:
+        t = re.sub(r'\s+at\s+[^,]*\b(library|park|center|centre|museum|plaza|school|hall)$',
+                   '', t)
+    t = re.sub(r'[^a-z0-9 ]+', ' ', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def _origin_rank(e):
+    # The organizer/library's own record beats an aggregator listing of the
+    # same event (Marin Mommies is the aggregator source here).
+    return 0 if e.get('origin') == 'marin-mommies' else 1
+
+
+def _event_key(e, when):
+    return (_norm_event_title(e.get('title'), e.get('venue')),
+            (e.get('venue') or '').strip().lower(),
+            (e.get('city') or '').strip().lower(),
+            when, e.get('time'))
+
+
+def dedupe_events(events, dated):
+    """Drop cross-source duplicates: same venue + activity + local date/time.
+
+    Weekly-vs-weekly and dated-vs-dated collapse to the higher-ranked record
+    (official over aggregator; for dated ties the later-loaded file wins, so
+    hand-curated entries beat scraper ones). A dated record that matches a
+    weekly series on that weekday suppresses just that one occurrence via
+    skip_dates (honored by calendar.js, app.js and the JSON-LD expansion),
+    unless the weekly record outranks it, in which case the dated one drops.
+    """
+    dropped = 0
+
+    def collapse(items, when_of, later_wins):
+        nonlocal dropped
+        best = {}
+        for i, e in enumerate(items):
+            k = _event_key(e, when_of(e))
+            cur = best.get(k)
+            if cur is None:
+                best[k] = (i, e)
+                continue
+            dropped += 1
+            ci, ce = cur
+            if _origin_rank(e) > _origin_rank(ce) or (
+                    later_wins and _origin_rank(e) == _origin_rank(ce)):
+                best[k] = (i, e)
+        return [e for _, e in sorted(best.values(), key=lambda p: p[0])]
+
+    events = collapse(events, lambda e: e.get('day'), later_wins=False)
+    dated = collapse(dated, lambda e: e.get('date'), later_wins=True)
+
+    weekly = {}
+    for e in events:
+        weekly[_event_key(e, e.get('day'))] = e
+    kept_dated = []
+    for e in dated:
+        try:
+            dow = (datetime.date.fromisoformat(e['date']).weekday() + 1) % 7
+        except (KeyError, ValueError):
+            kept_dated.append(e)
+            continue
+        w = weekly.get(_event_key(e, dow))
+        if w is None:
+            kept_dated.append(e)
+        elif _origin_rank(e) >= _origin_rank(w):
+            w.setdefault('skip_dates', []).append(e['date'])
+            kept_dated.append(e)
+        else:
+            dropped += 1
+    if dropped:
+        print('deduped %d duplicate event record(s)' % dropped)
+    return events, kept_dated
+
+
 def event_env(e):
     t = (e.get('title') or '').lower()
     v = (e.get('venue') or '').lower()
@@ -283,7 +365,8 @@ def events_jsonld(ev, town, week_dates):
             dates = [e['date']] if e['date'] in week_dates else []
         elif 'day' in e:
             dates = [d for d in sorted(week_dates)
-                     if datetime.date.fromisoformat(d).weekday() == (e['day'] - 1) % 7]
+                     if datetime.date.fromisoformat(d).weekday() == (e['day'] - 1) % 7
+                     and d not in e.get('skip_dates', ())]
         else:
             continue
         for d in dates:
@@ -969,6 +1052,7 @@ def main():
             dated += load(f)
         except FileNotFoundError:
             pass  # first run before any refresh; weekly events still render
+    events, dated = dedupe_events(events, dated)
     base = BASE_URL
 
     keep, skipped = [], []

@@ -67,10 +67,17 @@
     }
   }
 
+  function weeklyForDate(dateStr) {
+    var dow = new Date(dateStr + 'T00:00:00').getDay();
+    /* skip_dates: a dated record for the same event replaces that one
+       weekly occurrence (build.py dedupe), so don't list both. */
+    return (weeklyByDay[dow] || []).filter(function (e) {
+      return !e.skip_dates || e.skip_dates.indexOf(dateStr) === -1;
+    });
+  }
+
   function eventsForDate(dateStr) {
-    var d = new Date(dateStr + 'T00:00:00');
-    var dow = d.getDay();
-    var list = (datedIndex[dateStr] || []).concat(weeklyByDay[dow] || []);
+    var list = (datedIndex[dateStr] || []).concat(weeklyForDate(dateStr));
     list.sort(function (a, b) {
       var ta = a.time || '99:99', tb = b.time || '99:99';
       return ta < tb ? -1 : (ta > tb ? 1 : 0);
@@ -79,9 +86,7 @@
   }
 
   function countForDate(dateStr) {
-    var d = new Date(dateStr + 'T00:00:00');
-    var dow = d.getDay();
-    return (datedIndex[dateStr] || []).length + (weeklyByDay[dow] || []).length;
+    return (datedIndex[dateStr] || []).length + weeklyForDate(dateStr).length;
   }
 
   var selectedDate = null;
